@@ -100,7 +100,7 @@ const cartProduct = computed(() => {
 
 onMounted(async () => {
     try {
-        const response = await fetch(`https://api.footballshopify.store/api/products/${route.params.handle}`)
+        const response = await fetch(`https://footballshopify.store/api/products/${route.params.handle}`)
         const result = await response.json()
         
         if (result.success && result.data) {

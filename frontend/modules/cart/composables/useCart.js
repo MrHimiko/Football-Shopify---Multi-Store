@@ -40,7 +40,7 @@ export const useCart = () => {
 
         try {
             const config = useRuntimeConfig()
-            const apiBase = config.public.apiBase || 'https://api.footballshopify.store'
+            const apiBase = config.public.apiBase || 'https://footballshopify.store/api'
 
             const lines = items.value.map(item => ({
                 merchandiseId: item.variantId,

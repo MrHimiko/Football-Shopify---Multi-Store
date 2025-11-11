@@ -24,7 +24,7 @@ export default defineNuxtConfig({
     
     runtimeConfig: {
         public: {
-            apiBase: process.env.NUXT_PUBLIC_API_BASE || 'https://api.footballshopify.store'
+            apiBase: process.env.NUXT_PUBLIC_API_BASE || 'https://footballshopify.store/api'
         }
     }
 })

@@ -33,7 +33,7 @@ const error = ref(null)
 
 onMounted(async () => {
     try {
-        const response = await fetch('https://api.footballshopify.store/api/products')
+        const response = await fetch('https://footballshopify.store/api/products')
         const result = await response.json()
         
         if (result.success && result.data && result.data.edges) {

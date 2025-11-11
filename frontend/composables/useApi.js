@@ -1,7 +1,7 @@
 export const useApi = () => {
     const config = useRuntimeConfig()
     
-    const apiBase = 'https://api.footballshopify.store/api'
+    const apiBase = 'https://footballshopify.store/api'
     
     const fetchProducts = async (page = 1) => {
         try {
