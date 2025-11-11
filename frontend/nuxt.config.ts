@@ -5,6 +5,11 @@ export default defineNuxtConfig({
     
     modules: ['@pinia/nuxt'],
     
+    devServer: {
+        host: '0.0.0.0',
+        port: 3000
+    },
+    
     app: {
         head: {
             title: 'Shopify Headless Store',
